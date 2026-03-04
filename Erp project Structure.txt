@@ -1,0 +1,20 @@
+erp_system/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+│
+├── database/
+│   └── db.py
+│
+├── modules/
+│   ├── hr.py
+│   ├── inventory.py
+│   ├── sales.py
+│   ├── accounting.py
+│   └── reports.py
+│
+├── templates/
+│   └── index.html
+│
+└── static/

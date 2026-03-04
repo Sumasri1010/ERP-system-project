@@ -1,0 +1,29 @@
+CREATE DATABASE erp_db;
+
+USE erp_db;
+
+CREATE TABLE employees(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+position VARCHAR(100),
+salary INT
+);
+
+CREATE TABLE products(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+quantity INT,
+price INT
+);
+
+CREATE TABLE orders(
+id INT AUTO_INCREMENT PRIMARY KEY,
+product_id INT,
+quantity INT
+);
+
+CREATE TABLE transactions(
+id INT AUTO_INCREMENT PRIMARY KEY,
+type VARCHAR(50),
+amount INT
+);
